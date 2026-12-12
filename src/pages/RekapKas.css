@@ -434,15 +434,15 @@
 }
 
 .rekap-table-scroll {
-  overflow-x: auto;
+  width: 100%;
+  overflow-x: auto; 
 }
 
 .rekap-table {
   width: 100%;
-  min-width: 880px;
   border-collapse: collapse;
   text-align: left;
-  table-layout: fixed;
+  table-layout: auto;
 }
 
 .rekap-table th:nth-child(1),

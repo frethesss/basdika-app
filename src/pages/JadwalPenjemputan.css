@@ -125,15 +125,15 @@
 }
 
 .jadwal-table-scroll {
+  width: 100%;
   overflow-x: auto;
 }
 
 .jadwal-table {
   width: 100%;
-  min-width: 820px;
   border-collapse: collapse;
   text-align: left;
-  table-layout: fixed;
+  table-layout: auto; /* Menyesuaikan lebar kolom otomatis tanpa memaksa scrollbar */
 }
 
 .jadwal-table th:nth-child(1),
